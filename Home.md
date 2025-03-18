@@ -1,4 +1,4 @@
-Welcome to the Craftcord wiki!
+Welcome to the Craftcord wiki!  
 If you are a normal user, refer to the following pages:
 - User Functionalities (WIP)
 - User Commands (WIP)
