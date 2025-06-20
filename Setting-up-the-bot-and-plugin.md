@@ -24,5 +24,5 @@
 5. Replace `yourDiscordBotTokenHere` placeholder with the token, WITHOUT removing the double quotations surrounding it.
 6. Go back to the channel in the server where you added the Discoord bot. Select the text channel you previously determined to use, right click, then click Copy Channel ID.
 7. Paste the Channel ID as an entry under `textChannels`
-8. Optionally, you can map Minecraft usernames to Discord usernames (so that in the text channel, it appears as if a Discord user playing in the Minecraft server is sending a message with the appropriate username and profile picture). The key is the Minecraft username, the value is the Discord userename. Please do not remove the double quotation marks.
+8. Optionally, you can map Minecraft usernames to Discord usernames (so that in the text channel, it appears as if a Discord user playing in the Minecraft server is sending a message with the appropriate username and profile picture). The key is the Minecraft username, the value is the Discord username (NOT display name). Please do not remove the double quotation marks.
 9. Start the Minecraft server again. Nice, installation is done!
